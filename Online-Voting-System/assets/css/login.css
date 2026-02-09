@@ -1,0 +1,119 @@
+	/* Coded with love by Mutiullah Samim */
+    body,
+    html {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        background: url(assets/images.bckg.jpg) center / cover;
+    }
+    .user_card {
+        height: 28rem;
+        width: 23rem;
+        margin-top: auto;
+        margin-bottom: auto;
+        background: #f39c12;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        padding: 1rem;
+        box-shadow: 0 0.4rem 0.8rem 0 rgba(0, 0, 0, 0.2), 0 0.6rem 2rem 0 rgba(0, 0, 0, 0.19);
+        -webkit-box-shadow: 0 0.4rem 0.8rem 0 rgba(0, 0, 0, 0.2), 0 6px 2rem 0 rgba(0, 0, 0, 0.19);
+        -moz-box-shadow: 0 0.4rem 0.8rem 0 rgba(0, 0, 0, 0.2), 0 0.6rem 2rem 0 rgba(0, 0, 0, 0.19);
+        border-radius: 0.5rem;
+
+    }
+    .brand_logo_container {
+        position: absolute;
+        height: 17rem;
+        width: 17rem;
+        top: -7.5rem;
+        border-radius: 50%;
+        background: #60a3bc;
+        padding: 1rem;
+        text-align: center;
+    }
+    .brand_logo {
+        height: 15rem;
+        width: 15rem;
+        border-radius: 50%;
+        border: 0.2rem solid white;
+    }
+    .form_container {
+        margin-top: 10rem;
+    }
+    .login_btn {
+        width: 100%;
+        background: #c0392b !important;
+        color: white !important;
+    }
+    .login_btn:focus {
+        box-shadow: none !important;
+        outline: 0px !important;
+    }
+    .login_container {
+        padding: 0 2rem;
+    }
+    .input-group-text {
+        background: #c0392b !important;
+        color: white !important;
+        border: 0 !important;
+        border-radius: 0.25rem 0 0 0.25rem !important;
+    }
+    .input_user,
+    .input_pass:focus {
+        box-shadow: none !important;
+        outline: 0px !important;
+    }
+    .custom-checkbox .custom-control-input:checked~.custom-control-label::before {
+        background-color: #c0392b !important;
+    }
+    .html {
+        font-size: 62.5%;
+    
+      }
+      
+    /* responsiveness */
+    
+    @media(max-width:400px) {
+        html {
+          font-size: 25%;
+        }
+      
+      }
+      
+      @media(min-width:401px) and (max-width:672px) {
+        html {
+          font-size: 35%;
+        }
+      
+      }
+      
+      @media(min-width:673px) and (max-width:768px) {
+        html {
+          font-size: 50%;
+        }
+      
+      }
+      
+      @media(min-width:769px) and (max-width:1000px) {
+        html {
+          font-size: 60%;
+        }
+      
+      }
+      
+      @media(min-width:1001px) and (max-width:1200px) {
+        html {
+          font-size: 70%;
+        }
+     
+      }
+      
+      @media(min-width:1201px) {
+        html {
+          font-size: 100%;
+        }
+      
+      }
